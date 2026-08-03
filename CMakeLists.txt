@@ -1,3 +1,9 @@
+# 默认为 ROS1 功能包
+if(NOT DEFINED ROS_EDITION)
+  set(ROS_EDITION "ROS1" CACHE STRING "ROS distribution edition" FORCE)
+  message(STATUS "ROS_EDITION not defined, defaulting to ROS1")
+endif()
+
 # judge which cmake codes to use 
 if(ROS_EDITION STREQUAL "ROS1")
 
